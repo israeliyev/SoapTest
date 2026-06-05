@@ -8,11 +8,5 @@ public class SoapTestApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(SoapTestApplication.class, args);
-        System.out.println("salam");
-        printWord("sss");
-    }
-
-    private static void printWord(String word) {
-        System.out.println(word);
     }
 }
