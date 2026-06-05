@@ -15,4 +15,6 @@ public class SoapTestApplication {
     private static void printWord(String word) {
         System.out.println(word);
     }
+
+    // this is soap
 }
